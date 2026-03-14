@@ -111,7 +111,7 @@
   deadline: '2025-07-10 23:59:59'
   timezone: UTC-12
   place: Rennes, France
-  date: 11-17, Jaunary, 2026
+  date: 11-17, January, 2026
   start: 2026-01-11
   end: 2026-01-17
   sub: PL
@@ -279,7 +279,7 @@
   link: https://www.caisconf.org/
   deadline: '2026-02-20 23:59:59'
   timezone: UTC-12
-  place: San Jos, California, United States
+  place: San Jose, California, United States
   date: 26 May - 29 May, 2026
   start: 2026-05-26
   end: 2026-05-29
@@ -292,9 +292,62 @@
   link: https://www.caisconf.org/
   deadline: '2026-02-27 23:59:59'
   timezone: UTC-12
-  place: San Jos, California, United States
+  place: San Jose, California, United States
   date: 26 May - 29 May, 2026
   start: 2026-05-26
   end: 2026-05-29
   sub: AI
   note: main paper submission
+
+- title: TASE
+  year: 2026
+  id: tase2026-abstract
+  link: https://tase2026.github.io
+  deadline: '2026-03-01 23:59:59'
+  timezone: UTC-12
+  place: Shanghai, China
+  date: 4 July - 6 July, 2026
+  start: 2026-07-04
+  end: 2026-07-06
+  sub: FM
+  note: abstract submission
+
+- title: TASE
+  year: 2026
+  id: tase2026
+  link: https://tase2026.github.io
+  deadline: '2026-03-07 23:59:59'
+  timezone: UTC-12
+  place: Shanghai, China
+  date: 4 July - 6 July, 2026
+  start: 2026-07-04
+  end: 2026-07-06
+  sub: FM
+  note: paper submission
+
+- title: Scala Workshop
+  year: 2026
+  id: scala2026
+  link: https://2026.workshop.scala-lang.org
+  deadline: '2026-03-23 23:59:59'
+  timezone: UTC-12
+  place: Brussels, Belgium
+  date: 29 June, 2026
+  start: 2026-06-29
+  end: 2026-06-29
+  sub: PL
+  note:
+
+- title: POPL
+  year: 2027
+  id: popl2027
+  link: https://conf.researchr.org/home/POPL-2027
+  deadline: '2026-07-09 23:59:59'
+  timezone: UTC-12
+  place: Mexico
+  date: 10-16, January, 2027
+  start: 2027-01-10
+  end: 2027-01-16
+  sub: PL
+  note:
+
